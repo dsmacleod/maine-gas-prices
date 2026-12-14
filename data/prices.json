@@ -1,105 +1,105 @@
 {
-  "updated": "2026-12-13T02:37:44Z",
+  "updated": "2026-12-14T02:22:45Z",
   "state": {
     "name": "Maine",
-    "avg_regular": 3.495,
+    "avg_regular": 3.478,
     "trend": {
-      "week_ago": 3.64,
-      "month_ago": 4.091,
-      "year_ago": 2.987
+      "week_ago": 3.628,
+      "month_ago": 4.065,
+      "year_ago": 2.981
     }
   },
   "national": {
-    "avg_regular": 3.433
+    "avg_regular": 3.422
   },
   "counties": [
     {
       "name": "Androscoggin",
       "fips": "23001",
-      "avg_regular": 3.434
+      "avg_regular": 3.425
     },
     {
       "name": "Aroostook",
       "fips": "23003",
-      "avg_regular": 3.502
+      "avg_regular": 3.478
     },
     {
       "name": "Cumberland",
       "fips": "23005",
-      "avg_regular": 3.441
+      "avg_regular": 3.419
     },
     {
       "name": "Franklin",
       "fips": "23007",
-      "avg_regular": 3.594
+      "avg_regular": 3.595
     },
     {
       "name": "Hancock",
       "fips": "23009",
-      "avg_regular": 3.661
+      "avg_regular": 3.645
     },
     {
       "name": "Kennebec",
       "fips": "23011",
-      "avg_regular": 3.424
+      "avg_regular": 3.409
     },
     {
       "name": "Knox",
       "fips": "23013",
-      "avg_regular": 3.403
+      "avg_regular": 3.396
     },
     {
       "name": "Lincoln",
       "fips": "23015",
-      "avg_regular": 3.52
+      "avg_regular": 3.498
     },
     {
       "name": "Oxford",
       "fips": "23017",
-      "avg_regular": 3.581
+      "avg_regular": 3.554
     },
     {
       "name": "Penobscot",
       "fips": "23019",
-      "avg_regular": 3.532
+      "avg_regular": 3.513
     },
     {
       "name": "Piscataquis",
       "fips": "23021",
-      "avg_regular": 3.48
+      "avg_regular": 3.442
     },
     {
       "name": "Sagadahoc",
       "fips": "23023",
-      "avg_regular": 3.686
+      "avg_regular": 3.665
     },
     {
       "name": "Somerset",
       "fips": "23025",
-      "avg_regular": 3.41
+      "avg_regular": 3.417
     },
     {
       "name": "Waldo",
       "fips": "23027",
-      "avg_regular": 3.642
+      "avg_regular": 3.618
     },
     {
       "name": "Washington",
       "fips": "23029",
-      "avg_regular": 3.654
+      "avg_regular": 3.648
     },
     {
       "name": "York",
       "fips": "23031",
-      "avg_regular": 3.428
+      "avg_regular": 3.42
     }
   ],
   "cheapest": {
     "name": "Knox",
-    "avg_regular": 3.403
+    "avg_regular": 3.396
   },
   "most_expensive": {
     "name": "Sagadahoc",
-    "avg_regular": 3.686
+    "avg_regular": 3.665
   }
 }
